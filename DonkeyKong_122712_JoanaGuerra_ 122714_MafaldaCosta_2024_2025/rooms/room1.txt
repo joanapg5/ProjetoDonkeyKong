@@ -1,0 +1,11 @@
+#0;room2.txt
+D G       
+WWWWWSWWWW
+     S    
+ WWWWWWSWW
+       S  
+SWWWWWWWWW
+SB   m    
+WWWWWWWWSW
+t H   b S 
+WWWWWWWWWW

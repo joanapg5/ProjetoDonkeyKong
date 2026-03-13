@@ -1,0 +1,10 @@
+Joana;0:21
+Joneca;0:24
+Elsa;0:24
+Gervasio;0:26
+Hugo;0:26
+Marta;0:27
+Tutu;0:27
+Mafalda;0:28
+Luis;0:29
+Artur;0:32
